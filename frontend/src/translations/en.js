@@ -1,0 +1,116 @@
+export default {
+  brand: "TrustShield AI",
+  tagline: "Citizens' First Line of Defense Against Cyber Fraud",
+  nav: {
+    scanners: "Threat Scanners",
+    alerts: "Scam Alerts",
+    quiz: "Awareness Quiz",
+    community: "Report Scam",
+    myReports: "My Reports",
+    history: "Scan History",
+    admin: "Command Center",
+    login: "Log In",
+    register: "Sign Up",
+    logout: "Log Out"
+  },
+  hero: {
+    badge: "Government 1930 Helpline Partnered Intelligence",
+    titleStart: "Shield Yourself From",
+    titleGradient: "Cyber Scams & Phishing",
+    titleEnd: "in Real Time",
+    subtitle: "Instantly analyze SMS, WhatsApp chats, suspicious payment screenshots, deceptive URLs, and viral forwards with explainable AI threat scores.",
+    statsScanned: "Scans Performed",
+    statsAccuracy: "Threat Coverage",
+    statsHelpline: "Emergency Helpline 1930",
+    statsActiveDefenders: "Active Citizens Shielded"
+  },
+  scanners: {
+    tabMessage: "Message Scanner",
+    tabUrl: "URL / Phishing",
+    tabScreenshot: "Screenshot OCR",
+    tabNews: "Fake News & Hoax",
+    msgPlaceholder: "Paste suspicious SMS, WhatsApp forward, or email text here (e.g. 'Your electricity will be disconnected tonight, call officer at...')",
+    msgBtn: "Analyze Message Safety",
+    urlPlaceholder: "Enter suspicious URL or website link (e.g. https://sbi-reward-claim.xyz)",
+    urlBtn: "Inspect Link & Domain",
+    screenshotTitle: "Upload Payment or Chat Screenshot",
+    screenshotDesc: "Drag & drop or select PNG, JPEG, WEBP file (Max 5MB)",
+    screenshotBtn: "Extract & Scan Screenshot",
+    newsPlaceholder: "Enter viral message or claim (e.g. 'UNESCO declared Indian anthem best in the world' or 'Free 5G recharge')",
+    newsBtn: "Verify Claim Authenticity",
+    analyzing: "Analyzing Threat Vector..."
+  },
+  report: {
+    riskGaugeTitle: "Threat Evaluation Meter",
+    confidence: "Confidence",
+    flagsTitle: "Identified Threat Indicators",
+    explanationTitle: "Detailed Threat Breakdown",
+    recommendationsTitle: "Immediate Action Required",
+    downloadPdf: "Download Official Audit Report (PDF)",
+    generatingPdf: "Generating PDF...",
+    safeVerdict: "LOW RISK DETECTED",
+    cautionVerdict: "CAUTION ADVISED",
+    dangerVerdict: "HIGH RISK / SCAM DETECTED"
+  },
+  quiz: {
+    title: "Scam Defense Readiness Quiz",
+    subtitle: "Test your ability to spot real-world cyber fraud, phishing links, and digital extortion scams.",
+    categoryLabel: "Category",
+    difficultyLabel: "Difficulty",
+    startQuiz: "Start Quiz",
+    questionProgress: "Question",
+    of: "of",
+    submitAnswer: "Confirm Answer",
+    nextQuestion: "Next Question",
+    finishQuiz: "View Score & Badge",
+    retake: "Retake Quiz",
+    scoreTitle: "Your Scam Awareness Score",
+    badgeEarned: "Badge Awarded",
+    explanation: "Why this matters"
+  },
+  community: {
+    title: "Report a Cyber Scam / Fraud",
+    subtitle: "Help protect the Indian public by submitting suspicious phone numbers, phishing URLs, and fraudulent payment QR codes.",
+    category: "Scam Category",
+    incidentDate: "Incident Date",
+    phone: "Fraudster Phone Number (Optional)",
+    url: "Suspicious Website / Link (Optional)",
+    message: "Message / Communication Text (Optional)",
+    description: "Detailed Description of Incident",
+    screenshot: "Upload Screenshot Evidence (Optional, max 5MB)",
+    submitBtn: "Submit Citizen Threat Report",
+    submitting: "Submitting Report...",
+    successTitle: "Report Filed Successfully!",
+    refId: "Tracking Reference ID",
+    notice: "If you have lost money, dial 1930 immediately within the golden hour to freeze the fraudster's bank account."
+  },
+  myReports: {
+    title: "My Submitted Scam Reports",
+    subtitle: "Track the moderation review status and evidence of incidents you have reported.",
+    empty: "You have not submitted any incident reports yet.",
+    statusSubmitted: "Submitted",
+    statusReview: "Under Review",
+    statusVerified: "Verified",
+    statusDismissed: "Dismissed",
+    viewAttachment: "View Evidence Screenshot",
+    notes: "Moderation Feedback"
+  },
+  alerts: {
+    title: "Verified Cyber Scam Registry",
+    subtitle: "Curated advisories from CERT-In, RBI, NPCI, and CyberDost on emerging digital fraud methods.",
+    searchPlaceholder: "Search advisories (e.g. Digital Arrest, Electricity, APK)...",
+    filterAll: "All Categories",
+    readMore: "View Threat Breakdown & Defense Tips →",
+    howItWorks: "How the Scam Works",
+    warningSigns: "Red Flags & Warning Signs",
+    prevention: "Prevention & Recovery Protocol",
+    officialSource: "Official Advisory Source"
+  },
+  helplineBanner: {
+    title: "National Cyber Crime Reporting Helpline",
+    dial: "Dial 1930",
+    description: "Immediate emergency assistance for online financial fraud & cyber crimes across India.",
+    portalBtn: "Visit cybercrime.gov.in"
+  }
+};
+

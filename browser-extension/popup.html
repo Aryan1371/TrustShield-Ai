@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrustShield AI</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="extension-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo-icon">🛡️</div>
+        <div>
+          <h1 class="brand-title">TrustShield AI</h1>
+          <p class="brand-subtitle">Real-Time Threat Inspector</p>
+        </div>
+      </div>
+      <a href="options.html" target="_blank" class="gear-btn" title="Settings">⚙️</a>
+    </header>
+
+    <!-- Target URL Card -->
+    <div class="url-card">
+      <div class="url-label">CURRENT TAB</div>
+      <div class="url-text" id="tabUrlDisplay">Detecting active page...</div>
+    </div>
+
+    <!-- Actions -->
+    <div class="action-section">
+      <button id="scanBtn" class="primary-btn">
+        <span class="btn-icon">⚡</span>
+        <span id="scanBtnText">Analyze Current Page</span>
+      </button>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loadingSection" class="loading-state hidden">
+      <div class="radar-spinner"></div>
+      <p class="loading-text">Inspecting domain structure & safety heuristics...</p>
+    </div>
+
+    <!-- Error State -->
+    <div id="errorSection" class="error-banner hidden">
+      <p id="errorMsg">Could not connect to TrustShield backend.</p>
+    </div>
+
+    <!-- Results Section -->
+    <div id="resultSection" class="results-card hidden">
+      <!-- Gauge -->
+      <div class="gauge-container">
+        <svg class="circular-chart" viewBox="0 0 36 36">
+          <path class="circle-bg"
+            d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831"
+          />
+          <path id="gaugePath" class="circle"
+            stroke-dasharray="0, 100"
+            d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831"
+          />
+          <text x="18" y="20.35" class="percentage" id="scoreNumber">0</text>
+        </svg>
+        <div class="risk-info">
+          <div class="risk-title">THREAT RISK</div>
+          <div id="riskBadge" class="risk-badge low">SAFE</div>
+        </div>
+      </div>
+
+      <!-- Flags List -->
+      <div class="flags-box">
+        <div class="section-title">Security Indicators</div>
+        <ul id="flagsList" class="flags-list"></ul>
+      </div>
+
+      <!-- Actionable Advice -->
+      <div class="advice-box">
+        <div class="section-title">Guidance</div>
+        <p id="explanationText" class="explanation-text"></p>
+      </div>
+
+      <!-- Footer CTA -->
+      <div class="results-footer">
+        <a id="dashboardLink" href="http://localhost:5173" target="_blank" class="dashboard-link">
+          Open Full TrustShield AI Dashboard →
+        </a>
+      </div>
+    </div>
+
+    <!-- Emergency Helpline Banner -->
+    <div class="helpline-footer">
+      <span>Cyber Emergency? Dial <strong>1930</strong> (India)</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+

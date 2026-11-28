@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TrustShield AI - Settings</title>
+  <style>
+    body {
+      background: #0a0e1a;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 30px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #3b82f6;
+    }
+    .field {
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #94a3b8;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      background: #0d1635;
+      border: 1px solid #1e293b;
+      border-radius: 6px;
+      color: #ffffff;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    .checkbox-field {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    .status {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #10b981;
+    }
+  </style>
+</head>
+<body>
+  <h1>🛡️ TrustShield AI Extension Preferences</h1>
+  
+  <div class="field">
+    <label for="apiUrl">Backend API URL</label>
+    <input type="text" id="apiUrl" value="http://localhost:8000" />
+  </div>
+
+  <div class="checkbox-field">
+    <input type="checkbox" id="autoScan" />
+    <label for="autoScan" style="margin-bottom: 0;">Automatically scan page when popup opens</label>
+  </div>
+
+  <button id="saveBtn">Save Preferences</button>
+  <div id="status" class="status"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>
+
